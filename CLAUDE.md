@@ -18,6 +18,10 @@ Full plan: docs/reference/winter-break-plan.pdf. Loop workflow: docs/ai-workflow
 - Free only: no paid APIs, cloud resources or services. If something might cost money,
   stop and ask.
 
+## Progress log
+At the start of a session, read `docs/progress.md`. Before a session ends, update it:
+what got done, any decisions made, and what's next. Keep it short.
+
 ## Feature workflow
 1. Ticket on the GitHub Projects board, with a risk tier (low, medium or high).
 2. Branch: `feat/<ticket#>-<short-name>` (in its own worktree from Week 2).
