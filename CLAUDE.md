@@ -57,4 +57,10 @@ Planted bugs live in `.claude/drills/`, which git ignores. Never reveal a drill'
 unless Allen asks for it.
 
 ## Commands
-Fill these in once the tooling exists (uv, ruff, mypy, pytest).
+- Install / sync dependencies: `uv sync`
+- Tests: `uv run pytest`
+- Lint: `uv run ruff check .` (add `--fix` to auto-fix)
+- Format: `uv run ruff format .`
+- Type check: `uv run mypy src`
+- Add a dependency (ask first): `uv add <pkg>`, or `uv add --dev <pkg>` for dev tools
+- Pre-commit hook (once per clone): `uv run pre-commit install`
